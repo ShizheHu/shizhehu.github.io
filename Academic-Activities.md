@@ -13,6 +13,8 @@
 
 <i> <b>Associate Editor</b>: Pattern Recognition, 2026.01-Now <a href = "https://www.sciencedirect.com/journal/pattern-recognition/about/editorial-board">[Link]</a> </i> <br>
 
+<i> <b>Associate Editor</b>: IEEE Transactions on Industrial Informatics (IEEE TII), 2026.12-Now <a href = "https://www.ieee-ies.org/pubs/transactions-on-industrial-informatics/associate-editors">[Link]</a> </i> <br>
+
 <i> <b>Editorial Board</b>: Information Processing and Management (IP&M), 2025.07-Now <a href = "https://www.sciencedirect.com/journal/information-processing-and-management/about/editorial-board">[Link]</a> </i> <br>
 
 <i> <b>Early Career Editorial Board</b>: Technologies, 2026.11-Now <a href = "https://www.mdpi.com/journal/technologies/early-career-editors?page_no=1">[Link]</a> </i> <br>
