@@ -8,6 +8,8 @@ layout: default
 
 <p style="margin-top: 6px;"><li>[<font color="red"><b>Set-Top</b></font>] Looking for highly-motivated "<b>PhD/Master students</b>".
 
+<p style="margin-top: 6px;"><li>[<font color="red">05-Dec-2026</font>] "<b> Invitation to Serve as Associate Editor </b>" of <font color="green"> IEEE Transactions on Industrial Informatics (TII) Journal (CAS Rank Q1) <a href = "https://www.ieee-ies.org/pubs/transactions-on-industrial-informatics/associate-editors">[Link]</a></font>.</li></p> 
+
 <p style="margin-top: 6px;"><li>[<font color="red">01-Dec-2026</font>] "<b>One paper</b>" is accepted by <font color="green">AAAI'27 (CCF-A)</font>.</li></p>
 
 <p style="margin-top: 6px;"><li>[<font color="red">20-Nov-2026</font>] "<b>One paper</b>" is accepted by <font color="green">IEEE TIP (CCF-A)</font>.</li></p>
