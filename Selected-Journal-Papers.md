@@ -4,6 +4,8 @@
 ## 2027
 <ol>
 
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[TIP]</b></font> Sijia Li#, Yangdong Ye#, Guoliang Zou, Tianyi Zhang, <b>Shizhe Hu*</b>: <i><u> Self-supervised Trusted Dual Information Bottleneck for Multi-modal Clustering</u></i>. <font color="green"> IEEE Transactions on Image Processing (<b>TIP</b>) </font>, 36: 16-30, Jan. 2027. (CCF Rank A) <a href = "https://ieeexplore.ieee.org/document/11822091">[PDF]</a> </li></p> 
+
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[PR]</b></font> Kai Chen, Qiming Wang, Zhuoyue Qin, Youwei Wang*, <b>Shizhe Hu*</b>: <i><u> SpongeNet: Preserving Forgery Traces by Knowledge Sponge with Binary Information Bottleneck for Deepfake Detection </u></i>. <font color="green"> Pattern Recognition</font>, Feb. 2027. (CCF Rank B)  <a href = "https://www.sciencedirect.com/science/article/pii/S0031320326015657">[PDF]</a> <a href = "https://github.com/1Happ-cyber/Deepfake-SpongeNet">[Code]</a> </li></p>
 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[FCS]</b></font> <b>Shizhe Hu</b>, Jinlan Wang, Jiahao Fan, Sijia Li, Jin Qin, Xiaoheng Jiang, Pei Lv, and Mingliang Xu*: <i><u> Relational Contrastive Multi-view Clustering</u></i>. <font color="green"> Frontiers of Computer Science (<b>FCS</b>)</font>, 2027, 21 (2): 2102320. (CCF Rank T1) <a href = "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51585-z">[PDF]</a>  <a href = "https://github.com/ShizheHu/RCMVC-FCS2026">[Code]</a>  </li></p>
@@ -17,8 +19,6 @@
 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[TPAMI]</b></font> Hongzhao Li, <b>Shizhe Hu</b>, Xianglong Shen, Hualei Wan, Mingyuan Jiu, Shupan Li*, Muhammad Haris Khan, and Mingliang Xu*: <i><u> Invariance, Stability, and Diversity: A Unified Framework for Multimodal Domain Generalization </u></i>. <font color="green"> IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) </font>, Nov. 2026. (CCF Rank A) <a href = "https://ieeexplore.ieee.org/document/11774980">[PDF]</a> </li></p>
 
-<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[TIP]</b></font> Sijia Li#, Yangdong Ye#, Guoliang Zou, Tianyi Zhang, <b>Shizhe Hu*</b>: <i><u> Self-supervised Trusted Dual Information Bottleneck for Multi-modal Clustering</u></i>. <font color="green"> IEEE Transactions on Image Processing (<b>TIP</b>) </font>, 2026. (CCF Rank A) <a href = "https://ieeexplore.ieee.org/document/11822091">[PDF]</a> </li></p> 
- 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[TIP]</b></font> <b>Shizhe Hu</b>, Jiahao Fan, Yucong Wu, Jinlan Wang, Xiaoheng Jiang, Pei Lv, Mingliang Xu*: <i><u> To the Best of Trust: Full-Stage Trusted Multi-modal Clustering </u></i>. <font color="green"> IEEE Transactions on Image Processing (<b>TIP</b>) </font>, 35: 8635-8647, Aug. 2026. (CCF Rank A) <a href = "https://ieeexplore.ieee.org/document/11646956">[PDF]</a> </li></p> 
 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[TIP]</b></font> Zhengzheng Lou, Mingyang Lv, Yuhan Zhan, Yingxuan Li, Chaoyang Zhang, and <b>Shizhe Hu*</b>: <i><u> Granular Information Bottleneck for Deep Multi-modal Clustering </u></i>. <font color="green"> IEEE Transactions on Image Processing (<b>TIP</b>)</font>, 35: 7307-7318, Jul. 2026. (CCF Rank A) <a href = "https://ieeexplore.ieee.org/document/11602744">[PDF]</a> <a href = "https://github.com/ShizheHu/GIB-IEEE-TIP2026">[Code]</a> </li></p> 
