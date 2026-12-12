@@ -43,7 +43,7 @@
 
 <p style="margin-top: 8px;"><li> <b><b>(主持)</b> 郑州大学博士后基金项目 </b>, 2023.10-2025.12.</li></p> 
 
-<p style="margin-top: 8px;"><li> <b><b>(参与/骨干，<font face="verdana" color="blue"><b>在研</b></font>)</b> 郑州大学启明概念验证中心首批项目，《具身智能多功能自主安防机器人》</b>, 2026.01-2026.12. <a href = "https://www7.zzu.edu.cn/kjc/info/1066/4317.htm">[PDF]</a></li></p> 
+<p style="margin-top: 8px;"><li> <b><b>(参与/骨干)</b> 郑州大学启明概念验证中心首批项目，《具身智能多功能自主安防机器人》</b>, 2026.01-2026.12. <a href = "https://www7.zzu.edu.cn/kjc/info/1066/4317.htm">[PDF]</a></li></p> 
 
 </ol>
 
@@ -58,7 +58,7 @@
 
 <p style="margin-top: 8px;"><li> <b><b>(参与/骨干)</b> 郑州大学2024年度一流课程《数据库系统原理》，01-知识图谱类 </b>, 2024.</li></p> 
 
-<p style="margin-top: 8px;"><li> <b><b>(参与/骨干，<font face="verdana" color="blue"><b>在研</b></font>)</b> 郑州大学数智化专业建设项目，《计算机科学与技术专业数智化建设》，其中承担教学任务《程序设计综合课程设计》，拟认定等同于一项教改项目主持 </b>, 2026.09.</li></p> 
+<p style="margin-top: 8px;"><li> <b><b>(参与/骨干，<font face="verdana" color="blue"><b>在研</b></font>)</b> 郑州大学数智化专业建设项目，《计算机科学与技术专业数智化建设》，其中承担教学任务《程序设计综合课程设计》，拟认定等同于一项教改项目主持 </b>, 2026.09-2027.08.</li></p> 
 
 
 </ol>
