@@ -24,7 +24,7 @@
 
 <p style="margin-top: 8px;"><li><b>Jinlan Wang (王金兰)</b>, <font face="verdana" color="blue"><b>[Research]</b></font>: Deep Multi-modal Clustering. <font face="verdana" color="blue"><b>[Publish]</b></font>: <b>FCS'27 (CCF Rank T1)</b>. </li></p>
   
-<p style="margin-top: 8px;"><li><b>Zhangwen Gou (苟章文)</b>, <font face="verdana" color="blue"><b>[Research]</b></font>: Information Bottleneck Theory/Trusted Multi-modal Learning. <font face="verdana" color="blue"><b>[Publish]</b></font>: <b>ICLR'26 (CCF Rank A)</b>.  <font face="verdana" color="blue"><b>[荣誉]</b></font>：郑州大学2026年研究生国家奖学金. </li></p>
+<p style="margin-top: 8px;"><li><b>Zhangwen Gou (苟章文)</b>, <font face="verdana" color="blue"><b>[Research]</b></font>: Information Bottleneck Theory/Trusted Multi-modal Learning. <font face="verdana" color="blue"><b>[Publish]</b></font>: <b>ICLR'26 (CCF Rank A)</b>.  <font face="verdana" color="blue"><b>[荣誉]</b></font>：郑州大学2026年研究生国家奖学金、2026年郑州大学专业学位研究生优秀实践奖一等奖. </li></p>
 
 <p style="margin-top: 8px;"><li><b>Shuaiju Li (李帅举)</b>, <font face="verdana" color="blue"><b>[Research]</b></font>: Information Bottleneck Theory/Trusted Multi-modal Learning. </li></p>
 
