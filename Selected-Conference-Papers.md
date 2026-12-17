@@ -5,6 +5,10 @@
 ## 2027
 <ol>
 
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[ICLR'27]</b></font> Chaoyang Zhang#, Shuaiju Li#, Zhangwen Gou, Zhengzheng Lou, <b>Shizhe Hu*</b>: <i><u>	 Uncertainty-Driven Trustworthy Multi-modal Information Bottleneck Clustering</u></i>. <font color="green"> The Fifteenth In International Conference on Learning Representations (<b>ICLR</b>)</font>, California, April 26 - 28, 2027. (CCF Rank A) <a href = "">[PDF]</a> </li></p>
+
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[ICLR'27]</b></font> Chaoyang Zhang#, Jichang Feng, Zhengzheng Lou, <b>Shizhe Hu*</b>: <i><u>	 What to Preserve and Trust in Multi-modal Clustering: Cross-Guided Information Bottleneck with Reliable Contrastive Learning</u></i>. <font color="green"> The Fifteenth In International Conference on Learning Representations (<b>ICLR</b>)</font>, California, April 26 - 28, 2027. (CCF Rank A) <a href = "">[PDF]</a> </li></p>
+
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[AAAI'27]</b></font> Sijia Li#, Guoliang Zou#, Jingyi Zhao, Yangdong Ye*, <b>Shizhe Hu*</b>: <i><u> Learning Reliable Consensus for Multi-Modal Clustering	</u></i>. <font color="green"> AAAI Conference on Artificial Intelligence (<b>AAAI</b>)</font>, Canada, February 16th - 23th, 2027.(CCF Rank A) <a href = "">[PDF]</a> </li></p>
 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[AAAI'27]</b></font> Ziqin Xu, Hongzhao Li, Mingyuan Jiu, Hongru Zhao, <b>Shizhe Hu</b>, Mingliang Xu: <i><u> PC-GMC: Physics-Conditioned Continuous Expert Adaptation with Graph Memory Control for All-Day Lifelong Vision-and-Language Navigation	</u></i>. <font color="green"> AAAI Conference on Artificial Intelligence (<b>AAAI</b>)</font>, Canada, February 16th - 23th, 2027.(CCF Rank A) <a href = "">[PDF]</a> </li></p>
