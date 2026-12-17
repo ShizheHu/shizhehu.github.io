@@ -26,7 +26,7 @@
   
 <p style="margin-top: 8px;"><li><b>Zhangwen Gou (苟章文)</b>, <font face="verdana" color="blue"><b>[Research]</b></font>: Information Bottleneck Theory/Trusted Multi-modal Learning. <font face="verdana" color="blue"><b>[Publish]</b></font>: <b>ICLR'26 (CCF Rank A)</b>.  <font face="verdana" color="blue"><b>[荣誉]</b></font>：郑州大学2026年研究生国家奖学金、2026年郑州大学专业学位研究生优秀实践奖一等奖. </li></p>
 
-<p style="margin-top: 8px;"><li><b>Shuaiju Li (李帅举)</b>, <font face="verdana" color="blue"><b>[Research]</b></font>: Information Bottleneck Theory/Trusted Multi-modal Learning. </li></p>
+<p style="margin-top: 8px;"><li><b>Shuaiju Li (李帅举)</b>, <font face="verdana" color="blue"><b>[Research]</b></font>: Information Bottleneck Theory/Trusted Multi-modal Learning. <font face="verdana" color="blue"><b>[Publish]</b></font>: <b>ICLR'27 (CCF Rank A)</b>. </li></p>
 
 <p style="margin-top: 8px;"><li><b>Yujun Wang (王玉骏)</b>, <font face="verdana" color="blue"><b>[Research]</b></font>: Deep Multi-modal Clustering. <font face="verdana" color="blue"><b>[Publish]</b></font>: <b> EITEE'26 (CCF Rank T1, <font face="verdana" color="red"><b>[Cover Article (封面文章) in Aug. 2026]</b></font>).</b> </li></p>
 
@@ -64,6 +64,8 @@
 <p style="margin-top: 8px;"><li><b>Shuai Xi (席帅)</b>, <font face="verdana" color="blue"><b>[Research]</b></font>: Large Model Evaluation and Safety (Dataset Automatic Augmentation). <font face="verdana" color="blue"><b>[Co-Supervising 协助指导]</b></font>.</li></p>
 
 <p style="margin-top: 8px;"><li><b>Yuliang Yan (闫玉良)</b>, <font face="verdana" color="blue"><b>[Research]</b></font>: Large Model Evaluation and Safety (Dataset Contamination Mitigation). <font face="verdana" color="blue"><b>[Co-Supervising 协助指导]</b></font>.</li></p>
+
+<p style="margin-top: 8px;"><li><b>Jichang Feng (冯继昌)</b>, <font face="verdana" color="blue"><b>[Research]</b></font>: Information Bottleneck Theory/Trusted Multi-modal Learning. <font face="verdana" color="blue"><b>[Co-Supervising 协助指导]</b></font>. <font face="verdana" color="blue"><b>[Publish]</b></font>: <b>ICLR'27 (CCF Rank A)</b>. </li></p>
 
 </ol>
 
