@@ -29,6 +29,9 @@
 
 <i> <b> Guest Editor</b>: Pattern Recognition Journal, From 15-Nov-2025 to 31-Oct-2026, Special Issue: Evolving Multi-View Learning: From Theory to High-Impact Applications <a href = "https://www.sciencedirect.com/special-issue/327380/evolving-multi-view-learning-from-theory-to-high-impact-applications">[Link]</a> </i>  <br>
 
+<i> <b> 客座编辑 </b>: 《电子与信息学报》, 2026.12.21~2027.06.30, 专刊: 具身智能与世界模型 <a href = "https://mp.weixin.qq.com/s/n9VoDfoBltRVN1FFDFEdXQ">[Link]</a> </i>  <br>
+
+
 <p style="margin-top: 8px;"><li><b>Area Chair/Senior Program Committee for Conferences</b>:</li></p>
 
 <i> <b> EACC </b>: VALSE 2026-2027 <a href = "https://valser.org/portal.php">[Link]</a> </i>  <br>
