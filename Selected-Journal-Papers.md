@@ -38,10 +38,6 @@
 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[计算机工程]</b></font> 姜晓恒, 孙柯凡, 邵蒙恩, <b>胡世哲*</b>, 徐明亮: <i><u> 联合类对抗学习和动态融合的可信多模态分类 </u></i>. <font color="green">计算机工程</font>. 2026. <a href = "https://kns.cnki.net/kcms2/article/abstract?v=kHYcgWPeIEbUoLLjrexNMGGgba6X8aDce4DRZEgDWmVet3QpGOSHJEFZ2HsL7Zul894aDJixQQ458DSambGNXG2uz_kkfq_uQo2DhWF0WQApgSMSxJugzUCqBROmC2WPBomubuJ9bF57-n9rpANlvVqikhSIMivy9veDcorVmDf8CNE8uB9jxg==&uniplatform=NZKPT&language=CHS">[PDF]</a> (CCF Rank T2) </li></p> 
 
-<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[计算机工程与应用]</b></font> 胡援浩, 娄铮铮, <b>胡世哲</b>, 张朝阳*, 焦重阳, 周清雷: <i><u> LGDLight：线图注意力驱动的区域交通信号控制 </u></i>. <font color="green">计算机工程与应用</font>. 2026. <a href = "https://link.cnki.net/urlid/11.2127.TP.20250228.1005.004">[PDF]</a> (CCF Rank T2) </li></p> 
-
-<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[计算机辅助设计与图形学学报]</b></font> 赵鸿儒，王凯迪，方国涛，<b>胡世哲</b>，陈炳锡，徐明亮*: <i><u> 文本引导的多模态融合类别级物体位姿估计方法</u></i>. <font color="green">计算机辅助设计与图形学学报</font>. 2026. (CCF Rank T1) <a href = "https://www.jcad.cn/article/doi/10.3724/SP.J.1089.2026-00041">[PDF]</a> </li></p> 
-
 </ol>
 
 ## 2025
