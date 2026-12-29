@@ -10,6 +10,8 @@
 
 <p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[FCS]</b></font> <b>Shizhe Hu</b>, Jinlan Wang, Jiahao Fan, Sijia Li, Jin Qin, Xiaoheng Jiang, Pei Lv, and Mingliang Xu*: <i><u> Relational Contrastive Multi-view Clustering</u></i>. <font color="green"> Frontiers of Computer Science (<b>FCS</b>)</font>, 2027, 21 (2): 2102320. (CCF Rank T1) <a href = "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51585-z">[PDF]</a>  <a href = "https://github.com/ShizheHu/RCMVC-FCS2026">[Code]</a>  </li></p>
 
+<p style="margin-top: 8px;"><li><font face="verdana" color="blue"><b>[电子与信息学报]</b></font> <b>胡世哲</b>, 范嘉豪，王金兰，姜晓恒，吕培，徐明亮*: <i><u> 深度多模态识别方法综述 </u></i>. <font color="green">电子与信息学报</font>. Feb. 2025. <a href = "">[PDF]</a> (CCF Rank T1) </li></p> 
+
 
 </ol>
 
